@@ -1,7 +1,7 @@
 [project]
 name = "text-to-sql-eval"
 version = "0.1.0"
-description = "How often does text-to-SQL give an answer that is wrong but looks right? Measured on a real e-commerce database."
+description = "Measures how often text-to-SQL returns plausible but wrong results, on a real e-commerce database."
 readme = "README.md"
 authors = [
     { name = "Bertan Günyel", email = "bertan.gunyel@gmail.com" }
