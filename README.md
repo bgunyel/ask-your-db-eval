@@ -1,6 +1,8 @@
 # text-to-sql-eval
 
-Measures how often a text-to-SQL system returns a wrong result that looks plausible. 50 business questions about a real e-commerce database; each result is checked against a hand-written, verified query.
+"Can we just ask our database in plain English?"
+
+This project evaluates the capabilities of a text-to-SQL system on a real e-commerce database by asking real business questions with known answers.
 
 ## Buckets
 
