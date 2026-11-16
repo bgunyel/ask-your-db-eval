@@ -1,0 +1,27 @@
+# Python generated files/folders
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.idea/
+.ipynb_checkpoints/
+
+# Virtual Environments
+.venv/
+
+# Coding Assistants Related
+.claude/
+
+# Data: Olist is CC BY-NC-SA 4.0 and is downloaded, never committed
+data/
+
+# Input/Output folders
+input/
+out/
+tmp/
+
+# Environment Variables (Supabase credentials, API keys)
+.env
+.env.*
