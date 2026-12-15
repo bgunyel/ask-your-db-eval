@@ -1,5 +1,5 @@
 [project]
-name = "text-to-sql-eval"
+name = "ask-your-db-eval"
 version = "0.1.0"
 description = "Measures how often text-to-SQL returns plausible but wrong results, on a real e-commerce database."
 readme = "README.md"
@@ -10,7 +10,7 @@ requires-python = ">=3.13"
 dependencies = []
 
 [project.scripts]
-text-to-sql-eval = "text_to_sql_eval:main"
+ask-your-db-eval = "ask_your_db_eval:main"
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
