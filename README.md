@@ -1,4 +1,4 @@
-# text-to-sql-eval
+# ask-your-db-eval
 
 "Can we just ask our database in plain English?"
 

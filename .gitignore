@@ -12,7 +12,8 @@ wheels/
 .venv/
 
 # Coding Assistants Related
-.claude/
+.claude/settings.local.json
+.claude/worktrees/
 
 # Data: Olist is CC BY-NC-SA 4.0 and is downloaded, never committed
 data/
